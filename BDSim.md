@@ -52,9 +52,9 @@ The following flags are optional
 
 Moreover, a subfolder named *conf* is demanded by the program, which holds three configuration files for the simulator to run correctly:
 
-- [logging.ini](wiki/ConfigurationFiles/BDSim/Logging)
-- [settings.ini](wiki/ConfigurationFiles/BDSim/Settings)
-- [sensors.ini](wiki/ConfigurationFiles/BDSim/Sensors)
+- [logging.ini](ConfigurationFiles/BDSim/Logging)
+- [settings.ini](ConfigurationFiles/BDSim/Settings)
+- [sensors.ini](ConfigurationFiles/BDSim/Sensors)
 
 
 **Output**
