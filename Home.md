@@ -1,2 +1,2 @@
 Welcome to the BDSim wiki!
-![Logo](/res/img/Logo.svg)
+![Logo](wiki/res/img/Logo.svg)
