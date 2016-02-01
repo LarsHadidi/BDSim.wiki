@@ -52,9 +52,9 @@ The following flags are optional
 
 Moreover, a subfolder named *conf* is demanded by the program, which holds three configuration files for the simulator to run correctly:
 
-- [logging.ini]()
-- [settings.ini]()
-- [sensors.ini]()
+- [logging.ini](ConfigurationFiles/BDSim/Logging)
+- [settings.ini](ConfigurationFiles/BDSim/Settings)
+- [sensors.ini](ConfigurationFiles/BDSim/Sensors)
 
 
 **Output**
@@ -75,7 +75,8 @@ For file format specifiaction for the files can be found in the following list:
 
 ## Logging
 
-After the program has started, it outputs the log messages as configured in *logging.ini*. By default, the following output will be presented on the screen
+After the program has started, it outputs the log messages as configured in *logging.ini*.
+An example how to interpret the default logging output is shown [here]()
 
 ### Initial logging
 
