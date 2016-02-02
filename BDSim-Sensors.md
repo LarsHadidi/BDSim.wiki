@@ -15,7 +15,7 @@ Its inverse is the number of simulation steps after which a sample will be taken
 where t<sub>tot</sub> is the total time for the simulation run and Δt the timestep value.
 Furthermore the number of datapoints N<sub>DP</sub> has to specified. Every datapoint is corresponds to the arithmetic average over N<sub>smp</sub>/N<sub>DP</sub> samples:
 
-![Samples per datapoint](https://cdn.rawgit.com/wiki/LarsHadidi/BDSim/res/TeX/SampleCount.svg)
+![Samples per datapoint](https://cdn.rawgit.com/wiki/LarsHadidi/BDSim/res/TeX/SamplesPerDatapoint.svg)
 
 In order to average over the whole run, only one datapoint is needed. If you want to observe the time evolution of the measured quantity, just specify more datapoints. Every datapoint is the an average over exactly the same number of samples.
 
