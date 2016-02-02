@@ -1,5 +1,5 @@
 In order to set up the general settings for **BDSim**, the program reads the file *settings.ini* located in the subfolder *conf*.
-It contains two sections with one parameter for each section. The two sections are
+The file contains two sections with one parameter for each section. The two sections are
 
 - Optimization
 - Benchmark
