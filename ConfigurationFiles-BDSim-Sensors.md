@@ -21,9 +21,9 @@ The sensors can be divided into two groups:
 
 |Configuration sensor|Quantity sensor|
 |--------------------|---------------|
-| CONFS, DEFECTS, PSI6, VORO-CELLS|ENERGY, PRESSURE, DEFECT-DENSITIES, GLOBAL-PSI6|
+|VORO-CELLS, CONFS, DEFECTS, PSI6|DEFECT-DENSITIES, ENERGY, PRESSURE, GLOBAL-PSI6|
 
-The behaviour of those two types of sensors are descriped [here]().
+The behavior of the sensors is described [here]().
 Each type has two parameters:
 
 ### **Configuration sensor**
