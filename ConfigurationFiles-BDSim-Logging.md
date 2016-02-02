@@ -30,7 +30,7 @@ Filter="%Severity% > 3"
 ```
 
 A sink section is defined like `[Sinks.MySink]` where `MySink` is a custom name for the sink.
-The sink destination type can be one of the available types listes [below](##Parameters).
+The sink destination type can be one of the available types listed below.
 
 ## Parameters
 
