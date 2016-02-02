@@ -5,7 +5,7 @@ The file contains two sections with one parameter for each section. The two sect
 - Benchmark
 
 The *Optimization* section contains a parameter named *cacheLineOptRate*. Its value defines the rate how often the array holding all particles should be sorted such that particles close to each other are close in memory space, too.
-The rate is a double precision floating point number between zero and one, and every one over rate steps the optimization is carried out.
+The rate is a double precision floating point number between zero and one, and every (one over rate) steps the optimization is carried out.
 
 The *Benchmark* section cotains a parameter named *steps* which is an unsigned integer number telling how many simulation steps the initial benchmark should cover.
 
