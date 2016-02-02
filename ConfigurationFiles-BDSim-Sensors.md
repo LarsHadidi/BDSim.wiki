@@ -23,7 +23,7 @@ The sensors can be divided into two groups:
 |--------------------|---------------|
 |VORO-CELLS, CONFS, DEFECTS, PSI6|DEFECT-DENSITIES, ENERGY, PRESSURE, GLOBAL-PSI6|
 
-The behavior of the sensors is described [here]().
+The behavior of the sensors is described [here](BDSim-Sensors).
 Each type has two parameters:
 
 ### **Configuration sensor**
