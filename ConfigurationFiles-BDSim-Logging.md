@@ -8,7 +8,6 @@ This is an example on how the may file look like:
 [Core]
 DisableLogging=false
 
-
 [Sinks.FileSink]
 Format="[%Timeline%] [%Severity%]	%Message%"
 Destination=TextFile
@@ -31,7 +30,7 @@ Filter="%Severity% > 3"
 ```
 
 A sink section is defined like `[Sinks.MySink]` where `MySink` is a custom name for the sink.
-The sink destination type can be one of the available types listes [below](#Parameters).
+The sink destination type can be one of the available types listes [below](##Parameters).
 
 ## Parameters
 
