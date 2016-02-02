@@ -3,51 +3,52 @@ The logging is delivered by using the [Boost Log Framework](http://www.boost.org
 
 Back-end and front-end compose a *sink*. In order to configure the sinks as well as the general settings, the *logging.ini* is read and used to set up the system.
 
-This is an example on how such a file looks like:
+This is an example on how the may file look like:
 ```
-# Comments are allowed. Comment line begins with the '#' character
-# and spans until the end of the line.
+[Core]
+DisableLogging=false
 
-# Logging core settings section. May be omitted if no parameters specified within it.
+
+[Sinks.FileSink]
+Format="[%Timeline%] [%Severity%]	%Message%"
+Destination=TextFile
+Asynchronous=false
+AutoFlush=true
+FileName="log/logfile-%Y-%m-%d_%H-%M-%S"
+
+[Sinks.ConsoleSink]
+Destination=Console
+Format="[%Timeline%] [%Severity%]	%Message%"
+Asynchronous=false
+```
+
+A comment line begins with the '#' character and spans until the end of the line.
+The logging core section may be omitted if no parameters specified within it. A filter may look like this
+```
 [Core]
 DisableLogging=false
 Filter="%Severity% > 3"
-
-# Sink settings sections
-[Sinks.MySink1]
-
-# Sink destination type
-Destination=Console
-
-# Sink-specific filter. Optional, by default no filter is applied.
-Filter="%Target% contains \"MySink1\""
-
-# Formatter string. Optional, by default only log record message text is written.
-Format="<%TimeStamp%> - %Message%"
-
-# The flag shows whether the sink should be asynchronous
-Asynchronous=false
-
-# Enables automatic stream flush after each log record.
-AutoFlush=true
 ```
+
+A sink section is defined like `[Sinks.MySink]` where `MySink` is a custom name for the sink.
+The sink destination type can be one of the available types listes [below](#Parameters).
 
 ## Parameters
 
 There are different sets of supported parameters for (taken from the [Boost Documentation](http://www.boost.org/doc/libs/1_58_0/libs/log/doc/html/log/detailed/utilities.html#log.detailed.utilities.setup.settings)):
 
-- [Core Section](ConfigurationFiles/BDSim/Logging-Core)
-- [Sinks Section](ConfigurationFiles/BDSim/Logging-Sinks)
-- - [Console Sink](ConfigurationFiles/BDSim/Logging-Console)
-- - [TextFile Sink](ConfigurationFiles/BDSim/Logging-TextFile)
-- - [Syslog Sink](ConfigurationFiles/BDSim/Logging-Syslog)
-- - [SimpleEventLog Sink](ConfigurationFiles/BDSim/Logging-SimpleEvent)
+- [Core Section](ConfigurationFiles-BDSim-Logging-Core)
+- [Sinks Section](ConfigurationFiles-BDSim-Logging-Sinks)
+- - [Console Sink](ConfigurationFiles-BDSim-Logging-Console)
+- - [TextFile Sink](ConfigurationFiles-BDSim-Logging-TextFile)
+- - [Syslog Sink](ConfigurationFiles-BDSim-Logging-Syslog)
+- - [SimpleEventLog Sink](ConfigurationFiles-BDSim-Logging-SimpleEvent)
 
 
 
 ## Format Strings
 
- Filters and formatters can be constructed from a descriptive string following a certain [grammar](ConfigurationFiles/BDSim/Logging-FormatString-Grammar).
+ Filters and formatters can be constructed from a descriptive string following a certain [grammar](ConfigurationFiles-BDSim-Logging-FormatString-Grammar).
 
  The available attributes are
 
