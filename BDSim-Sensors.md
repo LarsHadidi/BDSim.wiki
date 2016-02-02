@@ -1,7 +1,7 @@
 # Sensors
 The simulation component **BDSim** employs several different sensors for measuring quantities and configurations of certain aspects of the system.
 
-Therefore, the sensors can be divided into two types:
+The sensors can be divided into two types:
 
 1. Quantity sensors
 2. Configuration sensors
