@@ -32,11 +32,10 @@ The equation of motion for the simulation is the overdamped Langevin equation wh
 
 Besides the default dependencies **BDSim** needs a modified version of [C. Rycroft's Voro++](http://math.lbl.gov/voro++/), provided in this repository, and [Numscale's Boost.SIMD](https://github.com/NumScale/boost.simd) library.
 
-For help on how to build each of them
+For help on building each of them
+
 - [Building Voro++ 2D]()
 - [Installing Boost.SIMD]()
-
-For help on customizing the CMakeLists.txt check [here]()
 
 ## Usage
 
@@ -55,7 +54,7 @@ The following flags are optional
 
 Moreover, a subfolder named *conf* is demanded by the program, which holds three configuration files for the simulator to run correctly:
 
-- [logging.ini](ConfigurationFiles-BDSim-Logging)
+- [logging.ini](ConfigurationFiles-Logging)
 - [settings.ini](ConfigurationFiles-BDSim-Settings)
 - [sensors.ini](ConfigurationFiles-BDSim-Sensors)
 

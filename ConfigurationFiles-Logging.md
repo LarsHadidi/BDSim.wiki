@@ -36,18 +36,18 @@ The sink destination type can be one of the available types listed below.
 
 There are different sets of supported parameters for (taken from the [Boost Documentation](http://www.boost.org/doc/libs/1_58_0/libs/log/doc/html/log/detailed/utilities.html#log.detailed.utilities.setup.settings)):
 
-- [Core Section](ConfigurationFiles-BDSim-Logging-Core)
-- [Sinks Section](ConfigurationFiles-BDSim-Logging-Sinks)
-- - [Console Sink](ConfigurationFiles-BDSim-Logging-Console)
-- - [TextFile Sink](ConfigurationFiles-BDSim-Logging-TextFile)
-- - [Syslog Sink](ConfigurationFiles-BDSim-Logging-Syslog)
-- - [SimpleEventLog Sink](ConfigurationFiles-BDSim-Logging-SimpleEvent)
+- [Core Section](ConfigurationFiles-Logging-Core)
+- [Sinks Section](ConfigurationFiles-Logging-Sinks)
+- - [Console Sink](ConfigurationFiles-Logging-Console)
+- - [TextFile Sink](ConfigurationFiles-Logging-TextFile)
+- - [Syslog Sink](ConfigurationFiles-Logging-Syslog)
+- - [SimpleEventLog Sink](ConfigurationFiles-Logging-SimpleEvent)
 
 
 
 ## Format Strings
 
- Filters and formatters can be constructed from a descriptive string following a certain [grammar](ConfigurationFiles-BDSim-Logging-FormatString-Grammar).
+ Filters and formatters can be constructed from a descriptive string following a certain [grammar](ConfigurationFiles-Logging-FormatString-Grammar).
 
  The available attributes are
 
