@@ -2,7 +2,7 @@
 
 ## Overview
 
-BDSim is the brownian dynamics simulator for twodimensional systems. It simulates passive brownian particles on a twodimensional domain and identifies topological defects. 
+BDSim is the brownian dynamics simulator for twodimensional systems. It simulates passive brownian particles on a twodimensional domain and identifies topological defects.
 
 ### System of measurement
 The simulator uses the following units of measurement:
@@ -65,16 +65,16 @@ Moreover, a subfolder named *conf* is demanded by the program, which holds three
 The output folder will contain a file named *params* which contains essentail information about the simulated system. Along with that sidecar file, the output data of the selected sensors can be found. It is recommended to move that folder always as a whole. The names of the files are not supposed to be renamed.
 The file format specifiactions can be found in the following list:
 
-- [params]()
-- [ENERGY]()
-- [PRESSURE]()
-- [CONFS]()
-- [VIZ]()
-- [DEFECTS-CONFIGURATIONS]()
-- [DEFECT-DENSITIES]()
-- [PSI6]()
-- [PSI6-GLOBAL]()
-- [VORO-CELLS]()
+- [params](BDSim-FileFormatSpecification-Text-params)
+- [ENERGY](BDSim-FileFormatSpecification-Text-ENERGY)
+- [PRESSURE](BDSim-FileFormatSpecification-Text-PRESSURE)
+- [CONFS](BDSim-FileFormatSpecification-Binary-CONFS)
+- [VIZ](BDSim-FileFormatSpecification-Binary-VIZ)
+- [DEFECTS-CONFIGURATIONS](BDSim-FileFormatSpecification-Binary-DEFECTS_CONFIGURATIONS)
+- [DEFECT-DENSITIES](BDSim-FileFormatSpecification-Text-DEFECT_DENSITIES)
+- [PSI6](BDSim-FileFormatSpecification-Binary-PSI6)
+- [PSI6-GLOBAL](BDSim-FileFormatSpecification-Text-PSI6_GLOBAL)
+- [VORO-CELLS](BDSim-FileFormatSpecification-Binary-VORO_CELLS)
 
 ## Logging
 
