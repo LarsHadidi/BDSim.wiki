@@ -21,7 +21,7 @@ For help on building each of them
 
 |Option|Value for option|
 |------|----------------|
-|-i    |Path to the folder containing the simulation output, specifically the DEFECTS-CONFIGURATIONS data and the params file|
+|-i    |Path to the folder containing the simulation output, specifically the the params file and the DEFECTS-CONFIGURATIONS data|
 |-o    |Path to an output folder which will hold the results. Will be created if not existent|
 
 The following flags are optional
