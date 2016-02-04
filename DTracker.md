@@ -3,7 +3,7 @@
 ## Overview
 
 DTracker associates the sequence of defect configurations into trajectories.
-In order to perform this task, the data association is done via a minium weighted bipartite matching.
+In order to perform this task, the data association is done via a minium weighted bipartite matching of maximum cardinality.
 
 ## Building
 
