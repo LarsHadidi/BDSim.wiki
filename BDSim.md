@@ -59,7 +59,7 @@ Moreover, a subfolder named *conf* is demanded by the program, which holds three
 - [sensors.ini](ConfigurationFiles-BDSim-Sensors)
 
 
-**Output**
+## Output
 
 The output folder will contain a file named *params* which contains essentail information about the simulated system. Along with that sidecar file, the output data of the selected sensors can be found. It is recommended to move that folder always as a whole. The names of the files are not supposed to be renamed.
 The file format specifiactions can be found in the following list:

@@ -35,7 +35,7 @@ Moreover, a subfolder named *conf* is demanded by the program, which holds two c
 - [logging.ini](ConfigurationFiles-Logging)
 - [settings.ini](ConfigurationFiles-DTracker-Settings)
 
-**Output**
+## Output
 
 The output folder will contain intermediate files for debugging purposes and the results. The intermediate file names consist of the prefix *DC_*, followed by the topological charge of the defects. They represent the defects configurations time evolution of one specific topological charge. Therefore, the set of those intermediate files represent the deinterlaced input data with respect to the topological charge. It is a out of memory preprocessing for large files.
 The trajectory files names start with *TR_*, followed by the topological charge of the defects.
