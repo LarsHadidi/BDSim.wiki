@@ -5,11 +5,11 @@
 DTAnalyzer reads in trajectory files and outputs statistics on those.
 These are the distribution of the life time of the defects and their root mean squared displacement. The program is designed to handle large datasets and operates in parallel.   The following figure illustrates how the program works:
 
-![](https://cdn.rawgit.com/wiki/LarsHadidi/BDSim/res/img/DTAnalyzer.svg)
+![DTAnalyzer program structure](https://cdn.rawgit.com/wiki/LarsHadidi/BDSim/res/img/DTAnalyzer.svg)
 
 ## Building
 
-Besides the default dependencies **DTAnalyzer** needs the [STXXL](http://stxxl.sourceforge.net/) library and [OenMP](http://openmp.org/wp/openmp-compilers/)
+Besides the default dependencies **DTAnalyzer** needs the [STXXL](http://stxxl.sourceforge.net/) library and [OpenMP](http://openmp.org/wp/openmp-compilers/)
 
 For help on building
 
