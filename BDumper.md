@@ -17,7 +17,7 @@ BDumper is a tool to convert the binary data formats into text based files. Ever
 |------|----------------|
 |-i    |Path to the folder containing the binary files to be dumped into text format|
 |-o    |Path to an output folder which will hold the results. Will be created if not existent|
-|-t    |Specifies the type of data from the input folder which will be dumped. The supported values are:<ul><li>**CONFS** for dumping the CONFS data</li></ul> <ul><li>**VIZ** for dumping the VIZ data</li></ul> <ul><li>**DEFECTS** for dumping the defects configurations data</li></ul> <ul><li>**PSI6** for dumping the local ψ<sub>6</sub> data</li></ul> <ul><li>**DTRJ** for dumping the trajectories</li></ul> <ul><li>**VCELLS** for dumpung the VORO-CELLS data</li></ul>|
+|-t    |Specifies the type of data from the input folder which will be dumped. The supported values are:<br/><br/><ul><li>**CONFS** for dumping the CONFS data</li><li>**VIZ** for dumping the VIZ data</li><li>**DEFECTS** for dumping the defects configurations data</li><li>**PSI6** for dumping the local ψ<sub>6</sub> data</li><li>**DTRJ** for dumping the trajectories</li><li>**VCELLS** for dumping the VORO-CELLS data</li></ul>|
 
 The following flags are optional
 
