@@ -42,5 +42,5 @@ The output folder will contain two files which contain the distribution of the d
 
 Both are text based files, the file format specifications are given in the following list:
 
-- [LTH]()
-- [RMSD]()
+- [LTH](DTAnalyzer-FileFormatSpecification-Text-LTH)
+- [RMSD](DTAnalyzer-FileFormatSpecification-Text-RMSD)
