@@ -31,7 +31,7 @@ endif (LIBName_FOUND)
 
 ## Installation of the libraries
 
-Some shortened instructions on installing the libraries manually into the default location are given here. It is assumed the [CMake](https://cmake.org/) is already available on the sysem as well as the build automation tool [Make](https://www.gnu.org/software/make/) and a C++11 compliant compiler. The steps stated below can be autoamtically executed using the *install.sh* script provided in the supplemetary materials' folder. It must be executed with root privileges and needs the Voro++2D directory as a subfolder. The boost library is assumed to be already installed in any case.
+Some shortened instructions on installing the libraries manually into the default location are given here. It is assumed the [CMake](https://cmake.org/) is already available on the sysem as well as the build automation tool [Make](https://www.gnu.org/software/make/) and a C++11 compliant compiler. The steps stated below can be autoamtically executed using the *install.sh* script provided in the supplemetary materials' folder. It must be executed with root privileges and needs the Voro++2D directory and the BoostSIMD directory as subfolders. The boost library is assumed to be already installed in any case.
 
 ### Voro++2D
 
@@ -46,12 +46,8 @@ sudo cp src/*.hh /usr/local/include/Voro++2D/
 ### Boost.SIMD
 
 ```
-git clone https://github.com/NumScale/boost.simd.git
-cd boost.simd
-mkdir build && cd build
-cmake ..
-make update.boost.dispatch
-sudo make install
+sudo mkdir /usr/local/include/BoostSIMD
+sudo cp -r BoostSIMD/include/* /usr/local/include/BoostSIMD/
 ```
 
 If your boost version is not up to date, set the USE_SELF_BOOST variable empty:
