@@ -1,7 +1,7 @@
 # RMSD
 
 This is a text based file which contains the root mean squared displacement as a function  of the defects' life time.
-Every line of the file corresponds to a time step. The number of lines equals the maximum lifetime of the system's defects.
+Every line of the file corresponds to samplingrate<sup>-1<sup> time steps. The number of lines equals the maximum lifetime of the system's defects.
 
 This is an example of the file:
 
