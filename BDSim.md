@@ -2,7 +2,7 @@
 
 ## Overview
 
-BDSim is the brownian dynamics simulator for twodimensional systems. It simulates passive brownian particles on a twodimensional domain and identifies topological defects.
+BDSim is the Brownian dynamics simulator for twodimensional systems. It simulates passive Brownian particles on a twodimensional domain and identifies topological defects.
 
 ### System of measurement
 The simulator uses the following units of measurement:
