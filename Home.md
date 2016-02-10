@@ -1,6 +1,6 @@
 # BDSim Wiki
 
-**BDSim** is a 2D brownian dynamics simulation software. Its primary purpose is the numerical analysis of *topological defects*, providing serveral programs for simulation, visualization and analysis.
+**BDSim** is a 2D Brownian dynamics simulation software. Its primary purpose is the numerical analysis of *topological defects*, providing serveral programs for simulation, visualization and analysis.
 Those programs are
 
 - [BDSim](BDSim)
@@ -9,4 +9,4 @@ Those programs are
 - [BDRenderer](BDRenderer)
 - [BDumper](BDumper)
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+The Software runs on a Linux operating system. A description on building it from source can be found [here](Build-Dependencies). After compiling the programs, check out the [tutorial](Walkthrough) to get to know some basic features.
