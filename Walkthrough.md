@@ -18,7 +18,7 @@ Let's get started by writing a runfile named *simple.json*
 }
 ```
 
-This will set up a system at a temperature of 2 ε / k, and a temporal resolution of 0.0001 σ² / D for each timestep. There will be a relaxation for 1,000 timesteps and the simulation will be performed for 100,000 timesteps. The initial state is a hexagonal grid consisting of 1024 particles at a density of 0.938 particles / σ².
+This will set up a system at a temperature of 2 ε / k, and a temporal resolution of 0.0001 σ² / D for each timestep. There will be a relaxation for 10,000 timesteps and the simulation will be performed for another 10,000 timesteps. The initial state is a hexagonal grid consisting of 1024 particles at a density of 0.938 particles / σ².
 
 In the BDSim folder, the runfile is placed in a subfolder named *runfiles*.
 
