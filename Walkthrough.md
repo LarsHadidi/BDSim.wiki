@@ -8,8 +8,8 @@ Let's get started by writing a runfile named *simple.json*
 ```
 {
         "timestep": 0.0001,
-        "relaxation": 0.1,
-        "simtime": 10,
+        "relaxation": 1,
+        "simtime": 1,
         "temperature": 2,
 
         "sensors": ["ENERGY", "DEFECTS", "VORO-CELLS"],
