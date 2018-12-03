@@ -5,7 +5,7 @@
 DTAnalyzer reads in trajectory files and outputs statistics on those.
 These are the distribution of the life time of the defects and their root mean squared displacement. The program is designed to handle large datasets and operates in parallel.   The following figure illustrates how the program works:
 
-![DTAnalyzer program structure](https://cdn.rawgit.com/wiki/LarsHadidi/BDSim/res/img/DTAnalyzer.svg)
+![DTAnalyzer program structure](https://cdn.rawgit.com/wiki/LarsHadidi/BDSim/res/img/DTAnalyzer.png)
 
 ## Building
 

@@ -94,12 +94,12 @@ Now the results can be examined.
 
 **Life time distribution of the defets on a semi-logarithmic plot**
 
-![LTH Plot](https://cdn.rawgit.com/wiki/LarsHadidi/BDSim/res/img/Walkthrough-LTH.svg)
+![LTH Plot](https://cdn.rawgit.com/wiki/LarsHadidi/BDSim/res/img/Walkthrough-LTH.png)
 
 **Root mean square displacement of the defects**
 
-![RMSD](https://cdn.rawgit.com/wiki/LarsHadidi/BDSim/res/img/Walkthrough-RMSD.svg)
+![RMSD](https://cdn.rawgit.com/wiki/LarsHadidi/BDSim/res/img/Walkthrough-RMSD.png)
 
 **Energy of the system**
 
-![ENERGY Plot](https://cdn.rawgit.com/wiki/LarsHadidi/BDSim/res/img/Walkthrough-ENERGY.svg)
+![ENERGY Plot](https://cdn.rawgit.com/wiki/LarsHadidi/BDSim/res/img/Walkthrough-ENERGY.png)

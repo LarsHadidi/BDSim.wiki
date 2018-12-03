@@ -9,6 +9,6 @@ and another list of k coordinates in counter clockwise order of a polygon which 
 
 The specification of an individual frame is as follows:
 
-![VORO-CELLS Frame Specification](https://cdn.rawgit.com/wiki/LarsHadidi/BDSim/res/BinaryFileFormats/VORO-CELLS.svg)
+![VORO-CELLS Frame Specification](https://cdn.rawgit.com/wiki/LarsHadidi/BDSim/res/BinaryFileFormats/VORO-CELLS.png)
 
 where N denotes the total number of particles, k the number of vertices of a voronoi cell, x and y the coordinates of that vertices, ψ<sub>6</sub> the local bond orientational order parameter and q the topological charge.

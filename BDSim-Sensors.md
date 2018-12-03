@@ -11,12 +11,12 @@ The sensors can be divided into two types:
 This type of sensor can measure a scalar quantity at a given samplingrate r<sub>smp</sub> ∈ [0, 1].
 Its inverse is the number of simulation steps after which a sample will be taken. Therefore, the total number of samples N<sub>smp</sub> reads
 
-![Number of samples](https://cdn.rawgit.com/wiki/LarsHadidi/BDSim/res/TeX/SampleCount.svg)
+![Number of samples](https://cdn.rawgit.com/wiki/LarsHadidi/BDSim/res/TeX/SampleCount.png)
 
 where t<sub>tot</sub> is the total time for the simulation run and Δt the timestep value.
 Furthermore the number of datapoints N<sub>DP</sub> has to specified. Every datapoint is corresponds to the arithmetic average over N<sub>smp</sub>/N<sub>DP</sub> samples:
 
-![Samples per datapoint](https://cdn.rawgit.com/wiki/LarsHadidi/BDSim/res/TeX/SamplesPerDatapoint.svg)
+![Samples per datapoint](https://cdn.rawgit.com/wiki/LarsHadidi/BDSim/res/TeX/SamplesPerDatapoint.png)
 
 In order to average over the whole run, only one datapoint is needed. If you want to observe the time evolution of the measured quantity, just specify more datapoints. Every datapoint is the an average over exactly the same number of samples.
 
@@ -26,13 +26,13 @@ There are four quantity sensors.
 
 Measures to total energy of the system by summing up the potential energy of each particle:
 
-![Total energy](https://cdn.rawgit.com/wiki/LarsHadidi/BDSim/res/TeX/TotalEnergy.svg)
+![Total energy](https://cdn.rawgit.com/wiki/LarsHadidi/BDSim/res/TeX/TotalEnergy.png)
 
 ### PRESSURE
 
 Measure the system's pressure using the virial theorem
 
-![Total energy](https://cdn.rawgit.com/wiki/LarsHadidi/BDSim/res/TeX/Pressure.svg)
+![Total energy](https://cdn.rawgit.com/wiki/LarsHadidi/BDSim/res/TeX/Pressure.png)
 
 Therefore a datapoint should consist of an sufficient amount of samples in order to produce reasonable values.
 
@@ -40,7 +40,7 @@ Therefore a datapoint should consist of an sufficient amount of samples in order
 
 The number of defects per total amount of particles is given by the defect density.
 
-![Defect density](https://cdn.rawgit.com/wiki/LarsHadidi/BDSim/res/TeX/DefectDensity.svg)
+![Defect density](https://cdn.rawgit.com/wiki/LarsHadidi/BDSim/res/TeX/DefectDensity.png)
 
 where N<sub>D</sub> represents the number of defects and N is the total amount of particles.
 
@@ -49,9 +49,9 @@ where N<sub>D</sub> represents the number of defects and N is the total amount o
 
 The global bond orientational order parameter is defined as
 
-![Global Psi6](https://cdn.rawgit.com/wiki/LarsHadidi/BDSim/res/TeX/GlobalPsi6.svg)
+![Global Psi6](https://cdn.rawgit.com/wiki/LarsHadidi/BDSim/res/TeX/GlobalPsi6.png)
 
-where N is the number of particles and ![Local Psi6](https://cdn.rawgit.com/wiki/LarsHadidi/BDSim/res/TeX/Psi6i.svg) is the local bond orientational order parameter of the i-th particle.
+where N is the number of particles and ![Local Psi6](https://cdn.rawgit.com/wiki/LarsHadidi/BDSim/res/TeX/Psi6i.png) is the local bond orientational order parameter of the i-th particle.
 
 ## Configuration sensors
 
