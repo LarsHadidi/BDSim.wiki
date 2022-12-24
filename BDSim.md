@@ -20,13 +20,19 @@ where k stands for the Boltzmann constant, D for the diffusion coefficient, ε a
 ### Forcefield
 Currently, there is only the repulsive part of the Weeks-Chandler-Anderson potential implemented which reads in the given unit system
 
-![Repulsive part of WCA potential](https://cdn.rawgit.com/wiki/LarsHadidi/BDSim/res/TeX/WCARepulsive.png)
+$$
+U(r)= \begin{cases}4 \cdot\left[\left(\frac{1}{r}\right)^{12}-\left(\frac{1}{r}\right)^6\right]+1 & r<\sqrt[6]{2} \\
+0 & r \geq \sqrt[6]{2}\end{cases}
+$$
+
 
 ### Integrator
 
 The equation of motion for the simulation is the overdamped Langevin equation which can be integrated using the Euler-Maruyama method:
 
-![Numerical integrator](https://cdn.rawgit.com/wiki/LarsHadidi/BDSim/res/TeX/EulerMaruyama.png)
+$$
+\vec{x}_i\left(t_n+\Delta t\right)=\vec{x}_i+\mu \sum_{\substack{j=1 \\ j \neq i}}^N \vec{F}_i\left(\vec{r}_j\right) \Delta t+\sqrt{2 D \Delta t} \cdot \vec{f}
+$$
 
 ## Building
 
